@@ -21,7 +21,7 @@ class TicketsActivity : AppCompatActivity() {
         // Make the activity full screen
         WindowCompat.setDecorFitsSystemWindows(window, false)
         
-        setContentView(R.layout.activity_tickets)
+        setContentView(R.layout.activity_payment)
         
         // Hide system UI for full screen
         hideSystemUI()

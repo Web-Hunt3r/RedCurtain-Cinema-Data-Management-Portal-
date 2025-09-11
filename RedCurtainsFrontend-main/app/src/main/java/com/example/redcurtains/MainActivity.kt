@@ -10,6 +10,7 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import androidx.fragment.app.Fragment
 
+
 class MainActivity : AppCompatActivity() {
     
     private lateinit var homeButton: ImageView
